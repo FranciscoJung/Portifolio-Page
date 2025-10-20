@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francisco Jung - Web Developer</title>
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/elements.css">
+    <link rel="stylesheet" href="assets/css/classes.css">
+    <link rel="stylesheet" href="assets/css/menu.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <input type="checkbox" role="button" aria-label="Close menu" name="" id="close-menu" class="close-menu">
+    <label class="close-menu-label" for="close-menu" title="close menu"></label>
+
+    <aside class="menu white-bg">
+        <div class="main-content menu-content">
+            <h1 onclick="getElementById('close-menu').checked = false;">
+                <a href="#home">Francisco Jung</a>
+            </h1>
+            <nav>
+                <ul onclick="getElementById('close-menu').checked = false;">
+                    <li><a href="#intro">About me</a></li>
+                    <li><a href="#grid-one">Technical Skills</a></li>
+                    <li><a href="#gallery">My work</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </aside>
+
+    <div class="menu-spacing"></div>
+
+    <section id="home" class="intro main-bg section">
+        <div class="main-content intro-content">
+            <div class="intro-text-content">
+                <h2>Hello, I'm Francisco Jung</h2>
+                <p>
+                    A Computer Science student at Unisinos University with a passion for web development. I specialize
+                    in building intuitive digital experiences using Java, JavaScript, and React.js. Currently seeking an
+                    internship opportunity to apply my skills in a professional environment.
+                </p>
+
+            </div>
+            <div class="intro-img">
+                <img src="assets/img/javascript.svg" alt="Logo de HTML, CSS, JS">
+            </div>
+        </div>
+    </section>
+
+    <section id="intro" class="white-bg section">
+        <div class="main-content top3-content">
+            <h2>About Me</h2>
+            <p>
+                My journey into technology is driven by a passion for problem-solving, a skill I've honed through my
+                Computer Science studies and comprehensive courses like HarvardX's CS50's Web Programming with Python
+                and JavaScript. My goal is to build a solid foundation for a successful career in tech.
+            </p>
+            <p>
+                My previous experience in an office environment taught me the importance of responsibility, customer
+                support, and clear communication—values I now bring to my development work. I am a dedicated and
+                collaborative person, eager to contribute to a team and grow my technical skills.
+            </p>
+        </div>
+    </section>
+
+    <section id="grid-one" class="grid-one main-bg section">
+        <div class="main-content grid-one-content">
+            <h2 class="grid-main-heading">Technical Skills</h2>
+            <p class="grid-description">A summary of my technical knowledge and the tools I work with.</p>
+            <div class="grid">
+                <article>
+                    <h3>Front-End Development</h3>
+                    <p>
+                        Experience in creating responsive web applications using HTML, CSS, JavaScript, and React.js. I
+                        also have knowledge of React Native.
+                    </p>
+                </article>
+                <article>
+                    <h3>Back-End & Languages</h3>
+                    <p>
+                        Skilled in object-oriented programming with Java and versatile development with Python, learned
+                        through projects and specialized courses.
+                    </p>
+                </article>
+                <article>
+                    <h3>Tools & Methodologies</h3>
+                    <p>
+                        Proficient with version control using Git & GitHub. Familiar with agile project management
+                        through Scrum and Kanban methodologies.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="grid-one white-bg section">
+        <div class="main-content grid-one-content">
+            <h2 class="grid-main-heading">My Work</h2>
+            <p class="grid-description">
+                Here are some of the projects I've developed. For more details and to see the code, please visit my <a
+                    href="https://github.com/FranciscoJung" target="_blank">GitHub profile</a>.
+            </p>
+            <div class="grid">
+                <div class="gallary-img">
+                    <a href="https://landing-page-seven-tawny.vercel.app" target="_blank">
+                        <img src="assets/img/landing-page.png" alt="Landing page">
+                    </a>
+                </div>
+                <div class="gallary-img">
+                    <a href="https://organo-gold-seven.vercel.app/" target="_blank">
+                        <img src="assets/img/organo.png" alt="Organo">
+                    </a>
+                </div>
+                <div class="gallary-img">
+                    <a href="https://jogo-do-numero-secreto-iota-umber-94.vercel.app/" target="_blank">
+                        <img src="assets/img/guess-the-number.png" alt="Guess the Number">
+                    </a>
+                </div>
+                <div class="gallary-img">
+                    <a href="https://simple-calculator-orpin-two.vercel.app/" target="_blank">
+                        <img src="assets/img/simple-calculator.png" alt="Simple calculator">
+                    </a>
+                </div>
+                <div class="gallary-img">
+                    <a href="https://tip-calculator-six-jet.vercel.app/" target="_blank">
+                        <img src="assets/img/tip-calculator.png" alt="Tip calculator">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="contact" class="intro main-bg section">
+        <div class="main-content intro-content">
+            <div class="intro-text-content">
+                <h2>Get in Touch</h2>
+                <p>I am actively looking for internship opportunities and would be happy to discuss how my skills can
+                    benefit your team. Feel free to reach out and connect with me on LinkedIn.</p>
+            </div>
+            <div class="intro-img">
+                <img src="assets/img/email.svg" alt="Logo de HTML, CSS, JS">
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer" class="footer white-bg">
+        <p><a rel="nofallow" target="_blank" href="https://www.linkedin.com/in/francisco-jung-ba8103233/">Made with
+                <span class="heart">♥</span> by Francisco Jung</a></p>
+    </footer>
+
+    <a class="back-to-top" href="#home">➤</a>
+</body>
+
+</html>
